@@ -1,0 +1,10 @@
+apiVersion: v1
+name: ipmi-tools
+appVersion: "1.1.0"
+description: A Helm chart for IPMI Tools to set the fan control on iDRAC
+sources:
+  - https://github.com/johnynfulleffect/homelab/tree/main/idrac
+maintainers:
+  - name: John Bateman
+    email: john.j.bateman@gmail.com
+version: 1.1.0

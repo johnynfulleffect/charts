@@ -1,0 +1,12 @@
+replicaCount: 1
+image:
+  repository: alombardo4/idrac-fan-control
+  tag: latest
+  pullPolicy: IfNotPresent
+extraEnvVars:
+  IDRAC_HOST: 10.99.0.13
+  FAN_SPEED: 20
+  MAXTEMP: 32
+secretEnvVars: idrac-ipmi-tools
+nodeSelector:
+  kubernetes.io/arch: amd64
