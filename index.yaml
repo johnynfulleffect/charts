@@ -1,0 +1,18 @@
+apiVersion: v1
+entries:
+  ipmi-tools:
+  - apiVersion: v1
+    appVersion: 1.1.0
+    created: "2026-01-24T22:44:38.967963132Z"
+    description: A Helm chart for IPMI Tools to set the fan control on iDRAC
+    digest: 380741db1807ca9f2e979efc208605fbc1c26b48fe23097ce30063f0f0a4f685
+    maintainers:
+    - email: john.j.bateman@gmail.com
+      name: John Bateman
+    name: ipmi-tools
+    sources:
+    - https://github.com/johnynfulleffect/homelab/tree/main/idrac
+    urls:
+    - https://github.com/johnynfulleffect/charts/releases/download/ipmi-tools-1.1.0/ipmi-tools-1.1.0.tgz
+    version: 1.1.0
+generated: "2026-01-24T22:44:38.96797292Z"
